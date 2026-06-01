@@ -1,0 +1,12 @@
+PHP (PHP: Hypertext Preprocessor) é uma linguagem criada por Rasmus Lerdorf em 1994. -- v1 1995
+Originalmente, PHP nem sequer pretendia ser uma linguagem de programação completa.
+
+Era apenas um conjunto de scripts para monitorar visitas em páginas web pessoais.
+
+O nome original era:
+
+Personal Home Page Tools
+
+Com o crescimento da web, PHP evoluiu até se tornar uma linguagem completa para desenvolvimento web.
+
+
